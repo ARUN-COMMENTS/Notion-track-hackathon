@@ -1,1 +1,1 @@
-# Notion-track-hackathon
+# Notion-track-backend-project
